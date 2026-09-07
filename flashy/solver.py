@@ -103,7 +103,7 @@ class BaseSolver:
         Log metrics for a given stage. Note that the overall metrics for a stage ran
         with `run_stage` are automatically logged from the returned dict of metrics.
         You might want however to log other metrics with a different stage name.
-        If called from outside a stage, you must pass the Formatter explicitely.
+        If called from outside a stage, you must pass the Formatter explicitly.
 
         See `flashy.logging.ResultLogger.log_metrics` for details"""
         if stage_name in self._pending_metrics:

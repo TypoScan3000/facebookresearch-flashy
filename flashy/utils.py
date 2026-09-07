@@ -19,7 +19,7 @@ AnyPath = tp.Union[Path, str]
 def averager(beta: float = 1):
     """
     Exponential Moving Average callback.
-    Returns a single function that can be called to repeatidly update the EMA
+    Returns a single function that can be called to repeatedly update the EMA
     with a dict of metrics. The callback will return
     the new averaged dict of metrics.
 

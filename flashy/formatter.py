@@ -23,13 +23,13 @@ class Formatter:
             The first matching pattern is used.
         default_format: format used for all other metrics.
         exclude_keys: see the included_keys.
-        include_keys: you can chose to exclude/include some metrics based on their name.
+        include_keys: you can choose to exclude/include some metrics based on their name.
             If `include_keys` is non empty but `exclude_keys` is empty, then all keys
             are excluded by default and only those in `include_keys` are included (e.g. whitelist).
             The opposite (`exclude_keys` non empty, but `include_keys` empty), then
             this defines a blacklist. If both are provided, we first exclude then include back.
-        include_formatted: if True (the default), implicitely include all metrics for which a format
-            has been explicitely given in `formats`.
+        include_formatted: if True (the default), implicitly include all metrics for which a format
+            has been explicitly given in `formats`.
     """
 
     def __init__(
@@ -73,7 +73,7 @@ class Formatter:
                 # exclude all keys in exclude_keys, then add back included ones.
                 return not self._is_excluded(key) or self._is_included(key)
             elif self.include_keys:
-                # Assume all keys are excluded except the one explicitely included.
+                # Assume all keys are excluded except the one explicitly included.
                 return self._is_included(key)
             else:
                 return True

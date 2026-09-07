@@ -34,7 +34,7 @@ def setup_logging(
 
     Args:
         with_file_log: if True, creates a log file in the XP folder,
-            or the folder given explicitely. Default is True.
+            or the folder given explicitly. Default is True.
         folder: customize folder to store the logs in.
         log_name: template for the filename of the log. Default is
             `solver.log.{rank}`.

@@ -3,7 +3,7 @@
 #
 # This source code is licensed under the license found in the
 # LICENSE file in the root directory of this source tree.
-"""For training adversarial losses, we provide an AdversarialLoss wrapper that encapsulate
+"""For training adversarial losses, we provide an AdversarialLoss wrapper that encapsulates
 the training of the adversarial loss. This allows us to keep the main training loop simple and
 to encapsulate the complexity of the adversarial loss training inside this utility class.
 """

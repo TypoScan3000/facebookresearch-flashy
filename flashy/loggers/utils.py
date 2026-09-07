@@ -102,7 +102,7 @@ def _flatten_dict(params: tp.Dict[str, tp.Any], delimiter: str = ".") -> tp.Dict
 
 
 def _sanitize_params(params: tp.Dict[str, tp.Any]) -> tp.Dict[str, tp.Any]:
-    """Returns params with non-primitvies converted to strings for logging.
+    """Returns params with non-primitives converted to strings for logging.
     >>> params = {"float": 0.3,
     ...           "int": 1,
     ...           "string": "abc",

@@ -80,7 +80,7 @@ class TensorboardLogger(ExperimentLogger):
     @rank_zero_only
     def log_metrics(self, prefix: tp.Union[str, tp.List[str]], metrics: dict, step: tp.Optional[int] = None) -> None:
         """Records metrics.
-        This method logs metrics as as soon as it received them.
+        This method logs metrics as soon as it receives them.
 
         Args:
             prefix: Prefix(es) to use for metric names when writing to smart logger
@@ -111,7 +111,7 @@ class TensorboardLogger(ExperimentLogger):
     def log_audio(self, key: str, prefix: tp.Union[str, tp.List[str]], audio: tp.Any, sample_rate: int,
                   step: tp.Optional[int] = None, **kwargs: tp.Any) -> None:
         """Records audio.
-        This method logs audio wave as soon as it received them.
+        This method logs audio waves as soon as it receives them.
 
         Args:
             prefix: Prefix(es) to use for metric names when writing to smart logger
@@ -143,7 +143,7 @@ class TensorboardLogger(ExperimentLogger):
     def log_image(self, prefix: tp.Union[str, tp.List[str]], key: str, image: tp.Any,
                   step: tp.Optional[int] = None, **kwargs: tp.Any) -> None:
         """Records image.
-        This method logs image as soon as it received them.
+        This method logs images as soon as it receives them.
 
         Args:
             prefix: Prefix(es) to use for metric names when writing to smart logger
@@ -173,7 +173,7 @@ class TensorboardLogger(ExperimentLogger):
     def log_text(self, prefix: tp.Union[str, tp.List[str]], key: str, text: str,
                  step: tp.Optional[int] = None, **kwargs: tp.Any) -> None:
         """Records text.
-        This method logs text as soon as it received them.
+        This method logs text as soon as it receives them.
 
         Args:
             prefix: Prefix(es) to use for metric names when writing to smart logger
